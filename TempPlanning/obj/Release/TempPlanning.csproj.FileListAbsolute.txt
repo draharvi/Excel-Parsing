@@ -1,0 +1,33 @@
+C:\Users\user\source\repos\TempPlanning\TempPlanning\bin\Release\TempPlanning.exe.config
+C:\Users\user\source\repos\TempPlanning\TempPlanning\bin\Release\TempPlanning.exe
+C:\Users\user\source\repos\TempPlanning\TempPlanning\bin\Release\TempPlanning.pdb
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.ResolveComReference.cache
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.Form1.resources
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.Properties.Resources.resources
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.GenerateResource.cache
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.exe
+C:\Users\user\source\repos\TempPlanning\TempPlanning\obj\Release\TempPlanning.pdb
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\bin\Release\TempPlanning.exe.config
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\bin\Release\TempPlanning.exe
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\bin\Release\TempPlanning.pdb
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.ResolveComReference.cache
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.Form1.resources
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.Properties.Resources.resources
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.GenerateResource.cache
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.exe
+C:\Users\user\Desktop\JOB\TempPlanning\TempPlanning\obj\Release\TempPlanning.pdb
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\bin\Release\TempPlanning.exe.config
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\bin\Release\TempPlanning.exe
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\bin\Release\TempPlanning.pdb
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.ResolveComReference.cache
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.Form1.resources
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.Properties.Resources.resources
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.GenerateResource.cache
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.exe
+C:\Users\user\Desktop\JOB\Копии С#\TempPlanning\TempPlanning\obj\Release\TempPlanning.pdb

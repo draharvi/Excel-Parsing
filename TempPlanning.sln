@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempPlanning", "TempPlanning\TempPlanning.csproj", "{010C4251-57C8-47A1-8162-ABAE081838B6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{010C4251-57C8-47A1-8162-ABAE081838B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{010C4251-57C8-47A1-8162-ABAE081838B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{010C4251-57C8-47A1-8162-ABAE081838B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{010C4251-57C8-47A1-8162-ABAE081838B6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37AF640E-AE8C-4AF0-AD9D-A5B417F13921}
+	EndGlobalSection
+EndGlobal
